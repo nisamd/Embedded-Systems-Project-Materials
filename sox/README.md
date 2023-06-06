@@ -49,7 +49,10 @@ sudo apt install sox libsox-fmt-mp3
 
     In:4.79% 00:00:12.46 [00:04:07.63] Out:598k  [!=====|=====!] Hd:0.0 Clip:29       
     ```
-
++ Draw spectrogram:
+    ```bash
+    $ sox music.wav -n spectrogram -o sp-img.png
+    ```
 ## Sources:
 + [Official SoX document (same as man page)](https://sox.sourceforge.net/sox.html)
 + [Unofficial doc on SoX](https://arielvb.readthedocs.io/en/latest/docs/commandline/sox.html)

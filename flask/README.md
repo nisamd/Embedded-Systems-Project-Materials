@@ -9,7 +9,7 @@ pip install Flask
 ## Run Examples
 First run the Python code:
 ```bash
-python example1.py
+flask --app example1 run
 ```
 Don't close the terminal. Go to `localhost:8080` in the browser to see the webpage.
 
