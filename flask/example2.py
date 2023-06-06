@@ -42,6 +42,4 @@ def submit_name():
     return redirect("/", code=302)
 
 if __name__ == '__main__':
-    # run on local host with 8080 port
-    # feel free to change it
-    app.run("127.0.0.1", "8080") 
+    app.run() 
